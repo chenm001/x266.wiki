@@ -1,3 +1,4 @@
+## Summary
 Since September 2020, I am almost unemployment (unpaid leave status until end of 2020), so I have more time to study and think about future of x265.
 
 As a result, I guess the x266 will be come back soon.
@@ -6,10 +7,10 @@ Moreover, I also retarget my x266 goal to mobile platforms during first stages.
 This blog is used to record the prepare, idea, concepts, and study experience during the development process, welcome to discuss with us.
 In order to maintain the accuracy, I write as Chinese and English language.
 
-Goal
+## Goal
 A good performance codec that the compression rate may be lower than others (such as VTM), but it is goal best cost performance balance in the engineering fields.
 
-Daily
+## Daily
 
 09/10/2020
 * Read documents about Qualcomm v67 DSP
