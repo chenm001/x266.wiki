@@ -1,0 +1,25 @@
+Since September 2020, I am almost unemployment (unpaid leave status until end of 2020), so I have more time to study and think about future of x265.
+
+As a result, I guess the x265 will be come back soon, and I will be create a new project to avoid name conflict with MCW version.
+Moreover, I also retarget my x265 goal to mobile platforms.
+
+This blog is used to record the prepare, idea, concepts, and study experience during the development process, welcome to discuss with us.
+In order to maintain the accuracy, I write as Chinese and English language.
+
+Daily
+
+09/10/2020
+* Read documents about Qualcomm v67 DSP
+  * The DSP is 4-parallelism VLIW architecture
+  * It is 32-bits address space
+  * 32 of registers, the R29-R31 are reserved
+    * R29 - SP
+    * R30 - FP
+    * R31 - LR
+  * Register can be pair as 64-bits, likely TI DSP
+  * Two of hardware zero-overhead loop
+  * Two of circular buffer
+  * Throughput is 4 of ALU32, 2 of LD/ST, 2 of branch, 1 of others
+
+
+
