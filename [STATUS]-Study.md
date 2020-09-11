@@ -12,6 +12,9 @@ A good performance codec that the compression rate may be lower than others (suc
 
 ## Daily
 
+09/12/2020
+* Initialize Import x266 and try to start continue develop x266-mobile encoder
+
 09/10/2020
 * Read documents about Qualcomm v67 DSP
   * The DSP is 4-parallelism VLIW architecture
