@@ -12,6 +12,9 @@ A good performance codec that the compression rate may be lower than others (suc
 
 ## Daily
 
+09/13/2020
+* The DDR4 burst length is 8 words, it means transaction is 64 or 128 bytes, so internal data struct design to 512 bytes unit may be better.
+
 09/12/2020
 * Initialize Import x266 and try to start continue develop x266-mobile encoder
 
