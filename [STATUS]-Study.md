@@ -14,6 +14,8 @@ A good performance codec that the compression rate may be lower than others (suc
 
 09/13/2020
 * The DDR4 burst length is 8 words, it means transaction is 64 or 128 bytes, so internal data struct design to 512 bytes unit may be better.
+* Finished design data struct for internal frame buffer, it is 512-bytes block, storage 16x16 YUV420 data into there and organization as YUV420SP. I think it is more DDR4 friendly and more suitable large width SIMD, such as AVX512.
+* Pack and prepare move to cheaper hotel in tomorrow.
 
 09/12/2020
 * Initialize Import x266 and try to start continue develop x266-mobile encoder
