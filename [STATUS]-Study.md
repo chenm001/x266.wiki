@@ -13,7 +13,6 @@ A good performance codec that the compression rate may be lower than others (suc
 ## Daily
 09/14/2020
 * Implement template SPS, PPS
-* Review Apple AArch64 x265 patches
 
 09/13/2020
 * The DDR4 burst length is 8 words, it means transaction is 64 or 128 bytes, so internal data struct design to 512 bytes unit may be better.
