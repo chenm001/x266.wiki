@@ -11,6 +11,8 @@ In order to maintain the accuracy, I write as Chinese and English language.
 A good performance codec that the compression rate may be lower than others (such as VTM), but it is goal best cost performance balance in the engineering fields.
 
 ## Daily
+09/14/2020
+* Implement template SPS, PPS
 
 09/13/2020
 * The DDR4 burst length is 8 words, it means transaction is 64 or 128 bytes, so internal data struct design to 512 bytes unit may be better.
