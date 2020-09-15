@@ -11,6 +11,9 @@ In order to maintain the accuracy, I write as Chinese and English language.
 A good performance codec that the compression rate may be lower than others (such as VTM), but it is goal best cost performance balance in the engineering fields.
 
 ## Daily
+09/16/2020
+* Suspend Encoder and explorer Decoder path architecture with DAG, it is most important component in my codec, I want to implement it as tasks schedule based.
+
 09/15/2020
 * Spends lot of time on DAG (Directed Acyclic Graph), it will be my base architecture for CU link.
 
