@@ -11,6 +11,9 @@ In order to maintain the accuracy, I write as Chinese and English language.
 A good performance codec that the compression rate may be lower than others (such as VTM), but it is goal best cost performance balance in the engineering fields.
 
 ## Daily
+09/15/2020
+* Spends lot of time on DAG (Directed Acyclic Graph), it will be my base architecture for CU link.
+
 09/14/2020
 * Implement template SPS, PPS
 
