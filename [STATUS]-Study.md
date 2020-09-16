@@ -14,6 +14,9 @@ A good performance codec that the compression rate may be lower than others (suc
 09/16/2020
 * Suspend Encoder and explorer Decoder path architecture with DAG, it is most important component in my codec, I want to implement it as tasks schedule based.
 
+09/16/2020
+* Hexagon does not support unalignment memory access, so I design bitstream low-level function work with 64 bits Cache.
+
 09/15/2020
 * Spends lot of time on DAG (Directed Acyclic Graph), it will be my base architecture for CU link.
 
